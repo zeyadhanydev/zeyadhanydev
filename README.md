@@ -13,9 +13,14 @@ Full stack developer from Egypt. I build web apps with React, Next.js, TypeScrip
 
 ## Frontend & Backend Stack
 
-**Frontend:** React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query
-**Backend:** Node.js, Prisma, PostgreSQL
-**Tools:** Git, Vercel, AI-assisted development (Claude, Codex)
+### Frontend
+React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query
+
+### Backend
+Node.js, Prisma, PostgreSQL
+
+### Tools
+Git, Vercel, AI-assisted development (Claude, Codex)
 
 ## Contact
 
