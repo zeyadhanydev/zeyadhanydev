@@ -11,7 +11,7 @@ Full stack developer from Egypt. I build web apps with React, Next.js, TypeScrip
 - **[Absent-Management-NextJs](https://github.com/zeyadhanydev/Absent-Management-NextJs)**: Employee absence and leave management with attendance tracking.
 - **[next-template-rtl](https://github.com/zeyadhanydev/next-template-rtl)**: a Next.js + shadcn/ui starter for RTL apps.
 
-## Stack
+## Frontend & Backend Stack
 
 **Frontend:** React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query
 **Backend:** Node.js, Prisma, PostgreSQL
